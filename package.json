@@ -1,0 +1,1 @@
+{"name":"pixel-race-online","private":true,"type":"module","scripts":{"build":"node build.mjs","test":"node --test room.test.mjs"},"dependencies":{"@netlify/database":"latest"}}
